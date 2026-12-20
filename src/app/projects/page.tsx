@@ -10,7 +10,7 @@ type SoftwareProject = {
 const softwareProjects: SoftwareProject[] = [
   {
     name: 'Subly',
-    description: 'Here to simplify the complicated subletting process on college campuses.',
+    description: 'Simplifying the complicated subletting process for college students.',
     url: 'https://subly-web-ioy1grr8v-joanneelins-projects.vercel.app/',
     thumbnail: '/images/projects/subly.png',
   },
