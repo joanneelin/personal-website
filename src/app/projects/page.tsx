@@ -21,6 +21,12 @@ const softwareProjects: SoftwareProject[] = [
     thumbnail: '/images/projects/pwhl-content-machine.png',
   },
   {
+    name: 'Echo',
+    description: 'Memory capsules pinned to a place, made for CIS 4120.',
+    url: 'https://echo-capsules.vercel.app/',
+    thumbnail: '/images/projects/echo.png',
+  },
+  {
     name: 'ReHome (all-in-one moving app)',
     description: 'Coming soon.',
     url: null,
