@@ -14,7 +14,7 @@ const softwareProjects: SoftwareProject[] = [
     description: 'Simplifying the complicated subletting process for college students.',
     url: 'https://subly-web-web.vercel.app/',
     thumbnail: '/images/projects/subly.png',
-    tools: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Turborepo', 'Vercel'],
+    tools: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Vercel'],
   },
   {
     name: 'PWHL Content Machine',
