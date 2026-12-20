@@ -38,8 +38,8 @@ const softwareProjects: SoftwareProject[] = [
     tools: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Gemini API', 'Vercel'],
   },
   {
-    name: 'Quote Shop (AI quotes for CNC machine shops)',
-    description: 'Coming soon.',
+    name: 'Quote Shop',
+    description: 'AI quotes for CNC, from drawing to PDF. Coming soon.',
     url: null,
     thumbnail: null,
   }/*,
