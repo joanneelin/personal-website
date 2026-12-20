@@ -15,6 +15,12 @@ const softwareProjects: SoftwareProject[] = [
     thumbnail: '/images/projects/subly.png',
   },
   {
+    name: 'PWHL Content Machine',
+    description: 'AI-powered content machine for PWHL, made for an ideathon.',
+    url: 'https://pwhl-content-machine.vercel.app/',
+    thumbnail: null,
+  },
+  {
     name: 'ReHome (all-in-one moving app)',
     description: 'Coming soon.',
     url: null,
