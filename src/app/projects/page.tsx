@@ -24,6 +24,13 @@ const softwareProjects: SoftwareProject[] = [
     tools: ['React Native', 'Expo', 'TypeScript', 'Supabase', 'Vercel'],
   },
   {
+    name: 'ORCA',
+    description: 'Control tower for AI agents that blocks risky actions and pauses them for human approval, made for a hackathon.',
+    url: 'https://orca-ai-agents.vercel.app/',
+    thumbnail: '/images/projects/orca.png',
+    tools: ['React', 'Vite', 'Tailwind CSS', 'Python', 'FastAPI', 'Vercel'],
+  },
+  {
     name: 'PWHL Content Machine',
     description: 'AI-powered content machine for PWHL, made for an ideathon.',
     url: 'https://pwhl-content-machine.vercel.app/',
