@@ -11,14 +11,14 @@ const softwareProjects: SoftwareProject[] = [
   {
     name: 'Subly',
     description: 'Simplifying the complicated subletting process for college students.',
-    url: 'https://subly-web-ioy1grr8v-joanneelins-projects.vercel.app/',
+    url: 'https://subly-web-web.vercel.app/',
     thumbnail: '/images/projects/subly.png',
   },
   {
     name: 'PWHL Content Machine',
     description: 'AI-powered content machine for PWHL, made for an ideathon.',
     url: 'https://pwhl-content-machine.vercel.app/',
-    thumbnail: null,
+    thumbnail: '/images/projects/pwhl-content-machine.png',
   },
   {
     name: 'ReHome (all-in-one moving app)',
