@@ -25,7 +25,7 @@ const softwareProjects: SoftwareProject[] = [
   },
   {
     name: 'ORCA',
-    description: 'Control tower for AI agents that blocks risky actions and pauses them for human approval, made for a hackathon.',
+    description: 'Control tower for AI agents, putting humans in the loop. Made for a hackathon.',
     url: 'https://orca-ai-agents.vercel.app/',
     thumbnail: '/images/projects/orca.png',
     tools: ['React', 'Vite', 'Tailwind CSS', 'Python', 'FastAPI', 'Vercel'],
