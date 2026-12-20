@@ -324,3 +324,23 @@ footer a:hover {
   font-size: 0.85rem;
   color: var(--muted);
 }
+
+.tool-tags {
+  list-style: none;
+  margin: 0.35rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.tool-tags li {
+  margin: 0;
+  font-size: 0.7rem;
+  line-height: 1;
+  color: var(--link);
+  padding: 0.25rem 0.45rem;
+  border: 1px solid var(--divider);
+  border-radius: 999px;
+  background: rgba(168, 197, 218, 0.06);
+}

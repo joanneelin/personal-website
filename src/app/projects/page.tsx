@@ -5,6 +5,7 @@ type SoftwareProject = {
   description: string;
   url: string | null;
   thumbnail: string | null;
+  tools?: string[];
 };
 
 const softwareProjects: SoftwareProject[] = [
@@ -13,18 +14,21 @@ const softwareProjects: SoftwareProject[] = [
     description: 'Simplifying the complicated subletting process for college students.',
     url: 'https://subly-web-web.vercel.app/',
     thumbnail: '/images/projects/subly.png',
+    tools: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Turborepo', 'Vercel'],
   },
   {
     name: 'PWHL Content Machine',
     description: 'AI-powered content machine for PWHL, made for an ideathon.',
     url: 'https://pwhl-content-machine.vercel.app/',
     thumbnail: '/images/projects/pwhl-content-machine.png',
+    tools: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Gemini API', 'Vercel'],
   },
   {
-    name: 'Echo',
-    description: 'Memory capsules pinned to a place, made for CIS 4120.',
+    name: 'Echo (CIS 4120 Project)',
+    description: 'Photo memory capsule app for traveling. This is only a demo, made for class.',
     url: 'https://echo-capsules.vercel.app/',
     thumbnail: '/images/projects/echo.png',
+    tools: ['React Native', 'Expo', 'TypeScript', 'Supabase', 'Vercel'],
   },
   {
     name: 'ReHome (all-in-one moving app)',
@@ -117,6 +121,11 @@ export default function ProjectsPage() {
               <div className="game-info">
                 <span className="game-name">{project.name}</span>
                 <span className="game-desc">{project.description}</span>
+                {project.tools && (
+                  <ul className="tool-tags" aria-label="Built with">
+                    {project.tools.map((tool) => <li key={tool}>{tool}</li>)}
+                  </ul>
+                )}
               </div>
             </a>
           ) : (
@@ -127,6 +136,11 @@ export default function ProjectsPage() {
               <div className="game-info">
                 <span className="game-name">{project.name}</span>
                 <span className="game-desc">{project.description}</span>
+                {project.tools && (
+                  <ul className="tool-tags" aria-label="Built with">
+                    {project.tools.map((tool) => <li key={tool}>{tool}</li>)}
+                  </ul>
+                )}
               </div>
             </div>
           )
