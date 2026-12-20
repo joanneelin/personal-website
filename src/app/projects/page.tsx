@@ -38,7 +38,7 @@ const softwareProjects: SoftwareProject[] = [
     tools: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Gemini API', 'Vercel'],
   },
   {
-    name: 'ReHome (all-in-one moving app)',
+    name: 'Quote Shop (AI quotes for CNC machine shops)',
     description: 'Coming soon.',
     url: null,
     thumbnail: null,
