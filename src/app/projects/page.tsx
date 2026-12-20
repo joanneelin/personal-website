@@ -28,7 +28,7 @@ const softwareProjects: SoftwareProject[] = [
     description: 'Control tower for AI agents, putting humans in the loop. Made for a hackathon.',
     url: 'https://orca-ai-agents.vercel.app/',
     thumbnail: '/images/projects/orca.png',
-    tools: ['React', 'Vite', 'Tailwind CSS', 'Python', 'FastAPI', 'Vercel'],
+    tools: ['React', 'Tailwind CSS', 'Python', 'FastAPI', 'Vercel'],
   },
   {
     name: 'PWHL Content Machine',
