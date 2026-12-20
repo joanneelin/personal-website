@@ -17,6 +17,12 @@ const softwareProjects: SoftwareProject[] = [
     tools: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Vercel'],
   },
   {
+    name: 'Quote Shop',
+    description: 'AI quotes for CNC, from drawing to PDF. Coming soon.',
+    url: null,
+    thumbnail: null,
+  },
+  {
     name: 'Echo (CIS 4120 Project)',
     description: 'Photo memory capsule app for traveling. This is only a demo, made for class.',
     url: 'https://echo-capsules.vercel.app/',
@@ -36,12 +42,6 @@ const softwareProjects: SoftwareProject[] = [
     url: 'https://pwhl-content-machine.vercel.app/',
     thumbnail: '/images/projects/pwhl-content-machine.png',
     tools: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Gemini API', 'Vercel'],
-  },
-  {
-    name: 'Quote Shop',
-    description: 'AI quotes for CNC, from drawing to PDF. Coming soon.',
-    url: null,
-    thumbnail: null,
   }/*,
   {
     name: 'Board of Advisors',
