@@ -8,6 +8,15 @@
           "value": "attachment; filename=\"resume.pdf\""
         }
       ]
+    },
+    {
+      "source": "/pitches/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ]
 }
